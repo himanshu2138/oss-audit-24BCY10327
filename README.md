@@ -49,9 +49,22 @@ This script asks some questions from the user and creates a small manifesto file
 
 ---
 
-##  How to Run the Scripts
+## How to Run the Scripts
 
-First open terminal and go to the project Folder:
+First open terminal and go to the project folder:
 
 ```bash
 cd OSS_Project
+```
+Give execute permission to all scripts:
+```bash
+chmod +x script1.sh script2.sh script3.sh script4.sh script5.sh
+```
+Run the scripts one by one:
+```bash
+./script1.sh
+./script2.sh
+./script3.sh
+./script4.sh /var/log/syslog
+./script5.sh
+```
